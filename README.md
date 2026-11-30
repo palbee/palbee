@@ -6,7 +6,7 @@ I'm an opinionated computer scientist with interests in software development, AI
 
 ## Professional
 
-Over my career I've been an expert witness, an educator, worked on public health staffing, computer security, applied computer vision for sports safety, conservation, and wildland fuel management. Most recently I've been working governance, risk, and compliance in the context of artificial intelligence.
+Over my career I've been an expert witness, an educator, worked on public health staffing, developed security first tools, applied computer vision for sports safety, evaluated cameras for conservation, measured marine mammals with cameras, and led the development of tools for wildland fuel management. Most recently I've been working in governance, risk, and compliance in the context of artificial intelligence.
 
 ## Hackathons
 
